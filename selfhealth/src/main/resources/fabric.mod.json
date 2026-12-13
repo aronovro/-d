@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "selfhealth",
+  "version": "${version}",
+  "name": "Self Health Indicator",
+  "description": "Shows your own HP like ZakoHealthIndicator.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.selfhealth.SelfHealthClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
